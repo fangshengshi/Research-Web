@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-17T11:10:42.823Z",
+  "generatedAt": "2026-10-23T12:06:33.718Z",
   "tracks": {
     "ai4s": {
       "label": "AI for Science",
@@ -106,13 +106,22 @@
       "direction": "神经工程 · 医疗器械 · 人机交互",
       "reports": [
         {
+          "slug": "reports-2026-BCI_Research_Weekly_2026-10-23",
+          "title": "脑机接口产业与投资观察周报｜2026-10-23",
+          "date": "2026-10-23",
+          "url": "/reports/bci/reports/2026/BCI_Research_Weekly_2026-10-23.html",
+          "format": "html",
+          "tags": [],
+          "latest": true
+        },
+        {
           "slug": "reports-2026-BCI_Research_Weekly_2026-10-09",
           "title": "脑机接口产业与投资观察周报｜2026-10-09",
           "date": "2026-10-09",
           "url": "/reports/bci/reports/2026/BCI_Research_Weekly_2026-10-09.html",
           "format": "html",
           "tags": [],
-          "latest": true
+          "latest": false
         },
         {
           "slug": "reports-2026-BCI_Research_Weekly_2026-09-18",
